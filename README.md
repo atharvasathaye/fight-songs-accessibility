@@ -28,3 +28,8 @@ Tableau, CSV data processing
 ## License
 
 MIT
+
+## Author
+
+Atharva Sathaye
+
