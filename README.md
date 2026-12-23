@@ -27,7 +27,7 @@ Tableau, CSV data processing
 
 ## License
 
-MIT
+Code and workbook: MIT. The fight-song data comes from FiveThirtyEight's [data repository](https://github.com/fivethirtyeight/data) (published with [this FiveThirtyEight story](https://projects.fivethirtyeight.com/college-fight-song-lyrics/)) and is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `fight_songs_dhh_tableau.csv` adds fields to that data.
 
 ## Author
 
